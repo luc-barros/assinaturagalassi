@@ -183,15 +183,11 @@ export default function App() {
         {/* Intro banner */}
         <div className="bg-gradient-to-r from-blue-900 via-blue-800 to-indigo-900 rounded-3xl p-6 sm:p-8 text-white shadow-md relative overflow-hidden">
           <div className="relative z-10 max-w-3xl space-y-3">
-            <div className="inline-flex items-center gap-2 bg-blue-700/60 text-blue-200 text-xs font-semibold px-3 py-1 rounded-full border border-blue-500/30">
-              <Sparkles className="w-3.5 h-3.5 text-yellow-300" />
-              Assinatura Gerada com Sucesso
-            </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
               Sua nova assinatura de email está pronta para uso
             </h2>
             <p className="text-sm sm:text-base text-blue-100/90 leading-relaxed">
-              Substituímos os dados do modelo original pelos dados de <strong>que serão preenchidos</strong>, mantendo a identidade visual exata do Galassi.
+              Preencha seus dados, valide o padrão visual do Galassi e copie para o cliente de e-mail.
             </p>
           </div>
           <div className="absolute right-0 top-0 bottom-0 w-1/3 opacity-10 pointer-events-none flex items-center justify-center">
